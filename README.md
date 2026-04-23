@@ -31,8 +31,8 @@ Python から TimeTree Web API を操作するための非公式クライアン�
 ## インストール
 
 ```bash
-git clone https://github.com/Tiv122530/timetree.git
-cd timetree/timetree-python
+git clone https://github.com/Tiv122530/timetree-python.git
+cd timetree-python
 pip install -r requirements.txt
 ```
 
@@ -157,9 +157,9 @@ for h in holidays:
 ## サンプルスクリプトの実行
 
 ```bash
-python timetree-python/examples/signin.py
-python timetree-python/examples/get_calendars.py
-python timetree-python/examples/create_event.py
+python examples/signin.py
+python examples/get_calendars.py
+python examples/create_event.py
 ```
 
 ---
@@ -226,7 +226,6 @@ TimeTree にログインします。セッション Cookie と CSRF トークン
 
 ## セキュリティに関する注意事項
 
-- **HAR ファイルをリポジトリにコミットしないでください。** セッショントークンやパスワードが含まれます。
 - 認証情報はソースコードに直接書かず、環境変数 (`.env` など) で管理してください。
 - `.gitignore` に `.env` と `*.har` が登録されています。
 
